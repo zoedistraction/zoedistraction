@@ -16,7 +16,7 @@ An all-in-one image and file studio that runs entirely in the browser, with no b
 - A game center with chess (with its own engine), checkers, reversi and more
 - WebGL background, GSAP animations, light and dark themes
 
-### [ZOE Poker: Poker Chip Companion](https://github.com/zoedistraction/Zoes-Pokerist-Showdown) · [Live site](https://pokerist-showdown.web.app)
+### [Zoe's Pokerist Showdown](https://github.com/zoedistraction/Zoes-Pokerist-Showdown) · [Live site](https://pokerist-showdown.web.app)
 
 <a href="https://github.com/zoedistraction/Zoes-Pokerist-Showdown">
   <img src="https://raw.githubusercontent.com/zoedistraction/Zoes-Pokerist-Showdown/4d9bcb64956b53b6513bb465e24364823ef2ea0a/docs/og.png" alt="Zoe's Pokerist Showdown" width="640" />
