@@ -1,6 +1,6 @@
 # Hi, I'm zoedistraction 👋
 
-สวัสดีครับ! I build web apps that run right in the browser+
+Hello! I build web apps that run right in the browser!
 ## ⭐ Featured projects
 
 ### [SMET-SURA](https://github.com/zoedistraction/smet-sura) · [Live site](https://smet-sura.online)
