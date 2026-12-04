@@ -4,11 +4,11 @@
 
 ## ⭐ Featured projects
 
+### [SMET-SURA](https://github.com/zoedistraction/smet-sura) · [Live site](https://smet-sura.online)
+
 <a href="https://github.com/zoedistraction/smet-sura">
   <img src="https://raw.githubusercontent.com/zoedistraction/smet-sura/main/public/og.png" alt="SMET-SURA" width="640" />
 </a>
-
-### [SMET-SURA](https://github.com/zoedistraction/smet-sura) · [Live site](https://smet-sura.online)
 
 An all-in-one image and file studio that runs entirely in the browser, with no backend server. I led a team of five as **Project Lead**.
 
