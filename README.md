@@ -19,7 +19,7 @@ An all-in-one image and file studio that runs entirely in the browser, with no b
 ### [ZOE Poker: Poker Chip Companion](https://github.com/zoedistraction/Zoes-Pokerist-Showdown) · [Open the app](https://pokerist-showdown.web.app)
 
 <a href="https://github.com/zoedistraction/Zoes-Pokerist-Showdown">
-  <img src="https://raw.githubusercontent.com/zoedistraction/Zoes-Pokerist-Showdown/main/docs/og.png?v=en" alt="Zoe's Pokerist Showdown" width="640" />
+  <img src="https://raw.githubusercontent.com/zoedistraction/Zoes-Pokerist-Showdown/4d9bcb64956b53b6513bb465e24364823ef2ea0a/docs/og.png" alt="Zoe's Pokerist Showdown" width="640" />
 </a>
 
 A web app that replaces physical poker chips for home games: deal real cards, and the app tracks every stack, bet, blind and pot.
